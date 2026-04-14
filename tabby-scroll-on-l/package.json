@@ -1,0 +1,17 @@
+{
+  "name": "tabby-scroll-on-l",
+  "version": "1.0.0",
+  "description": "Scrolls the terminal instead of clearing on Ctrl-L",
+  "keywords": [
+    "tabby-plugin"
+  ],
+  "main": "dist/index.js",
+  "author": "Tabby User",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/core": "^15",
+    "rxjs": "^7",
+    "tabby-core": "*",
+    "tabby-terminal": "*"
+  }
+}
